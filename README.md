@@ -1,7 +1,7 @@
 # Gitarrstämmare
 
-Tune an acoustic guitar in standard tuning, E A D G B E, with the microphone of
-a phone or a computer. The page hears which string you pluck and shows on the
+Tune a guitar with the microphone of a phone or a computer. The page hears
+which string you pluck, also while the others ring on, and shows on the
 headstock which tuning peg to turn, and which way. The page is in Swedish.
 
 **On the web:** <https://kvotab.se/gitarr.html>
